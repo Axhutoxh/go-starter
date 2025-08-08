@@ -1,2 +1,0 @@
-# go-starter
-Gin framework 
